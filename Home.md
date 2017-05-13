@@ -6,6 +6,5 @@ Los enlaces y explicaciones específicas sobre temas concretos se pueden encontr
 
 ## Sumario
 
-[Links](links)
-
-[Liquid](liquid)
+- [Links](links)
+- [Liquid](liquid)
